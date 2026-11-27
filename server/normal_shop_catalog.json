@@ -4025,1059 +4025,6 @@
       "available": true
     },
     {
-      "goodsId": 904400010,
-      "itemId": 4400010,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.10",
-      "description": "Vật liệu tăng 19 sao và 20 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/e283c8a5f9378bc4c61324dc040edc10dc4560c5afa814183d8dea804d6ccfc8.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "e283c8a5f9378bc4c61324dc040edc10dc4560c5afa814183d8dea804d6ccfc8"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400009,
-      "itemId": 4400009,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.9",
-      "description": "Vật liệu tăng 17 sao và 18 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/eef8efa36e3cc09301061dd9f87d7e20d3424e050464d7dbba2f64f7d2bea47a.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "eef8efa36e3cc09301061dd9f87d7e20d3424e050464d7dbba2f64f7d2bea47a"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400008,
-      "itemId": 4400008,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.8",
-      "description": "Vật liệu tăng 15 sao và 16 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/dbc3c1de82bc7520741c2a64cce6d01f66ce2492a1c1de3c3706b08650fc0b1b.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "dbc3c1de82bc7520741c2a64cce6d01f66ce2492a1c1de3c3706b08650fc0b1b"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400007,
-      "itemId": 4400007,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.7",
-      "description": "Vật liệu tăng 13 sao và 14 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/0be8bba6aaffa642349008758cdb4bcc6ac59be06c6608167160a570b48f6126.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "0be8bba6aaffa642349008758cdb4bcc6ac59be06c6608167160a570b48f6126"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400006,
-      "itemId": 4400006,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.6",
-      "description": "Vật liệu tăng 11 sao và 12 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/9b442384d455d1f33bef6d252235d699e27d2ef655fe3761a7e45dd897c06d78.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "9b442384d455d1f33bef6d252235d699e27d2ef655fe3761a7e45dd897c06d78"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400005,
-      "itemId": 4400005,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.5",
-      "description": "Vật liệu tăng 9 sao và 10 sao cho Trợ Thủ, hạt nhân năng lượng tương thích mạnh.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/7ed1f733576da85522c815318623e0b5b7434607e5d0c7e74d9a7f9a6added99.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "7ed1f733576da85522c815318623e0b5b7434607e5d0c7e74d9a7f9a6added99"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400004,
-      "itemId": 4400004,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.4",
-      "description": "Vật liệu tăng 7 sao và 8 sao cho Trợ Thủ, hạt nhân năng lượng tương thích mạnh.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/4cbe504033a251c49c70cdd75445acceb3d5e111882505266fbc3e342f14d3dc.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "4cbe504033a251c49c70cdd75445acceb3d5e111882505266fbc3e342f14d3dc"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400003,
-      "itemId": 4400003,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.3",
-      "description": "Vật liệu tăng 5 sao và 6 sao cho Trợ Thủ, hạt nhân năng lượng tương thích mạnh.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/10ae533846695bff7091245485b170a92e25861b74f332e3d498eb350eb953a6.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "10ae533846695bff7091245485b170a92e25861b74f332e3d498eb350eb953a6"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400002,
-      "itemId": 4400002,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.2",
-      "description": "Vật liệu tăng 3 sao và 4 sao cho Trợ Thủ, hạt nhân năng lượng tương thích mạnh.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/342e8933a0a02b31ed4dc4b0aac0831a7505fb2c9e8d8566771d6b6db8bead7b.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "342e8933a0a02b31ed4dc4b0aac0831a7505fb2c9e8d8566771d6b6db8bead7b"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904400001,
-      "itemId": 4400001,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Hạt Nhân Vạn Năng No.1",
-      "description": "Vật liệu tăng 1 sao và 2 sao cho Trợ Thủ Tank, hạt nhân tương thích mạnh.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/18e5ffc83c9dacbfcc900ab2a03b211c1415a64fee48b344e43a27ef5a068b56.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "18e5ffc83c9dacbfcc900ab2a03b211c1415a64fee48b344e43a27ef5a068b56"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 904000001,
-      "itemId": 4000001,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Máy Lưu Trữ Thông Tin",
-      "description": "用于转移小助手星级，强化等级，等级。精密的结构可以保证储存信息的安全。",
-      "icon": {
-        "url": "/html5/assets/m81314/original/c55f702ce1752bda9aebb6fedff89b33569a6c1a9957d5f3c3b6c825d1c86a52.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "c55f702ce1752bda9aebb6fedff89b33569a6c1a9957d5f3c3b6c825d1c86a52"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900010,
-      "itemId": 3900010,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.10",
-      "description": "Khi trợ thủ tăng 19 sao và 20 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.10",
-      "icon": {
-        "url": "/html5/assets/m81314/original/aa62766c1c26dc83259d0f08e7e8b51ec5e42a8bad14e8111578a7d265cb6ba7.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "aa62766c1c26dc83259d0f08e7e8b51ec5e42a8bad14e8111578a7d265cb6ba7"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900009,
-      "itemId": 3900009,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.9",
-      "description": "Khi trợ thủ tăng 17 sao và 18 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.9",
-      "icon": {
-        "url": "/html5/assets/m81314/original/cfc337cee9690464801196014c803dd5ce272e6e959050e93778829a8b7ae185.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "cfc337cee9690464801196014c803dd5ce272e6e959050e93778829a8b7ae185"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900008,
-      "itemId": 3900008,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.8",
-      "description": "Khi trợ thủ tăng 15 sao và 16 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.8",
-      "icon": {
-        "url": "/html5/assets/m81314/original/a166fca5f2ba2937b482960d83b202480117cfff44002cb5c921ed0a9093aaf6.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "a166fca5f2ba2937b482960d83b202480117cfff44002cb5c921ed0a9093aaf6"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900007,
-      "itemId": 3900007,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.7",
-      "description": "Khi trợ thủ tăng 13 sao và 14 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.7",
-      "icon": {
-        "url": "/html5/assets/m81314/original/68c8563a981234809c7d02e5bdd8117e9911d21ebfecb0a5e5986deab845d797.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "68c8563a981234809c7d02e5bdd8117e9911d21ebfecb0a5e5986deab845d797"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900006,
-      "itemId": 3900006,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.6",
-      "description": "Khi trợ thủ tăng 11 sao và 12 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.6",
-      "icon": {
-        "url": "/html5/assets/m81314/original/998860d7a151389e834b160246d66254e2e4fdfd65a8cbf9a109829a5a164d11.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "998860d7a151389e834b160246d66254e2e4fdfd65a8cbf9a109829a5a164d11"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900005,
-      "itemId": 3900005,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.5",
-      "description": "Khi trợ thủ tăng 9 sao và 10 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.5",
-      "icon": {
-        "url": "/html5/assets/m81314/original/9b02292b3066ce064e3b66bf8e74b3bc937ae05a5b66efca033402161328fd62.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "9b02292b3066ce064e3b66bf8e74b3bc937ae05a5b66efca033402161328fd62"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900004,
-      "itemId": 3900004,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.4",
-      "description": "Khi trợ thủ tăng 7 sao và 8 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.4",
-      "icon": {
-        "url": "/html5/assets/m81314/original/3c4d01d983489359e53f9e218e9a97cdbe26bcc1c830be37c6306bf25359784c.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "3c4d01d983489359e53f9e218e9a97cdbe26bcc1c830be37c6306bf25359784c"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900003,
-      "itemId": 3900003,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.3",
-      "description": "Khi trợ thủ tăng 5 sao và 6 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.3",
-      "icon": {
-        "url": "/html5/assets/m81314/original/7ca8b2d2f045836f46e68b131b05a32fce25423e376491e9db096fbe3df05006.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "7ca8b2d2f045836f46e68b131b05a32fce25423e376491e9db096fbe3df05006"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900002,
-      "itemId": 3900002,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.2",
-      "description": "Khi trợ thủ tăng 3 sao và 4 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.2.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/d1da5d0f37194adfb3fb41fd6b9cd22d758c40f3117c51135fc5563fff11b51e.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "d1da5d0f37194adfb3fb41fd6b9cd22d758c40f3117c51135fc5563fff11b51e"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903900001,
-      "itemId": 3900001,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Nano Đông Lạnh No.1",
-      "description": "Khi trợ thủ tăng 1 sao và 2 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.1.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/11ba0796b9351e7966e7a3eb98b525a7cfbf95f698527d1148e1017723edb5d0.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "11ba0796b9351e7966e7a3eb98b525a7cfbf95f698527d1148e1017723edb5d0"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800010,
-      "itemId": 3800010,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng Lv10",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 91-100, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 10.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/8db7154b42a461de3f000cf70ab2c600ae1a1300dbf869e6035b6806e64a5f63.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "8db7154b42a461de3f000cf70ab2c600ae1a1300dbf869e6035b6806e64a5f63"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800009,
-      "itemId": 3800009,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng Lv9",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 81-90, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 9.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/0122f2b83bd4bdbace221d546ce07451ab65a977b92c95ee1e271479306e06c6.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "0122f2b83bd4bdbace221d546ce07451ab65a977b92c95ee1e271479306e06c6"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800008,
-      "itemId": 3800008,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng Lv8",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 71-80, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 8.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/c841bd177bd0b702175491ff608898397989ecd3b6e812aee303c6f14ddb1a67.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "c841bd177bd0b702175491ff608898397989ecd3b6e812aee303c6f14ddb1a67"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800007,
-      "itemId": 3800007,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng Lv7",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 61-70, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 7.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/4ed4c996c090f1239f1fe51951ad9a0d3bd165f8e521cd8912c31da7d28e3600.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "4ed4c996c090f1239f1fe51951ad9a0d3bd165f8e521cd8912c31da7d28e3600"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800006,
-      "itemId": 3800006,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng Lv6",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 51-60, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 6.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/4c22e6b9e641baaa61dc4f53298a3e58d536a1af0204a32c2ecdf6b042dd249f.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "4c22e6b9e641baaa61dc4f53298a3e58d536a1af0204a32c2ecdf6b042dd249f"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800005,
-      "itemId": 3800005,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng Lv5",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 41-50, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 5.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/6d84025d5fdace1ae3d76d50a914925abea0d8a79e00fa816f33decb2d712e3b.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "6d84025d5fdace1ae3d76d50a914925abea0d8a79e00fa816f33decb2d712e3b"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800004,
-      "itemId": 3800004,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng Lv4",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 31-40, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 4.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/47f099f1007c5dfb65c1bce940e00325a6839aeb3e51e06df894f4fb82ec7de4.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "47f099f1007c5dfb65c1bce940e00325a6839aeb3e51e06df894f4fb82ec7de4"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800003,
-      "itemId": 3800003,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng Lv3",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 21-30, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 3.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/6056d1207a0eb61149bd21b865c35c79f6ad9e532f22da018d039c2da0277072.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "6056d1207a0eb61149bd21b865c35c79f6ad9e532f22da018d039c2da0277072"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800002,
-      "itemId": 3800002,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng lv2",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 11-20, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 2.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/1044b752383b9dccaa11c681b772acee83ca96a009f7f95de56cac87d0606222.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "1044b752383b9dccaa11c681b772acee83ca96a009f7f95de56cac87d0606222"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903800001,
-      "itemId": 3800001,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Tinh Thể Siêu Năng lv1",
-      "description": "Dùng cường hóa Trợ Thủ từ cấp 1-10, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 1.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/dee26186261fe7697a9879047ad99f036c8544856b29b9758c34dc3cce26441f.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "dee26186261fe7697a9879047ad99f036c8544856b29b9758c34dc3cce26441f"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903700008,
-      "itemId": 3700008,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Chip Siêu Dẫn No.8",
-      "description": "Trợ thủ +100000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.8.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/85fa3a16c29a2737308193cd5fa8e3ed3cd6a395c5254d01c25c5a79177ba576.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "85fa3a16c29a2737308193cd5fa8e3ed3cd6a395c5254d01c25c5a79177ba576"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903700007,
-      "itemId": 3700007,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Chip Siêu Dẫn No.7",
-      "description": "Trợ thủ +50000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.7.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/c6f4f6932f080e695a3d3ea97d6acd018c05c9ce36afe505a889b08de4b793f6.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "c6f4f6932f080e695a3d3ea97d6acd018c05c9ce36afe505a889b08de4b793f6"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903700006,
-      "itemId": 3700006,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Chip Siêu Dẫn No.6",
-      "description": "Trợ thủ +10000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.6.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/7094a552007d30da436590e9db6822d75850f16bbf81214dd5c30b990494780c.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "7094a552007d30da436590e9db6822d75850f16bbf81214dd5c30b990494780c"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903700005,
-      "itemId": 3700005,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Chip Siêu Dẫn No.5",
-      "description": "Trợ thủ +5000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.5.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/ef90b052ace9c51dc1d2722d04bc6a53fe92c4d0c4708bae33c1fae9ffc30483.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "ef90b052ace9c51dc1d2722d04bc6a53fe92c4d0c4708bae33c1fae9ffc30483"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903700004,
-      "itemId": 3700004,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Chip Siêu Dẫn No.4",
-      "description": "Trợ thủ +1000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.4.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/fb6c781ce45d9d3dc054a68d2ff2e5667b1107d9a6a11230fc6f5c68788634d9.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "fb6c781ce45d9d3dc054a68d2ff2e5667b1107d9a6a11230fc6f5c68788634d9"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903700003,
-      "itemId": 3700003,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Chip Siêu Dẫn No.3",
-      "description": "Trợ thủ +500 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.3.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/50aebdf65673872a7b146b9228d90df9e2643dde29c36b4d5c3c6084ffa2cf43.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "50aebdf65673872a7b146b9228d90df9e2643dde29c36b4d5c3c6084ffa2cf43"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903700002,
-      "itemId": 3700002,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Chip Siêu Dẫn No.2",
-      "description": "Trợ thủ +100 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.2.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/fb7ac9415e8643e8234bc2b658a48843df670d7a44ba6ae4c044d0d5c806328e.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "fb7ac9415e8643e8234bc2b658a48843df670d7a44ba6ae4c044d0d5c806328e"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
-      "goodsId": 903700001,
-      "itemId": 3700001,
-      "tab": 5,
-      "grantKind": "item",
-      "name": "Chip Siêu Dẫn No.1",
-      "description": "Trợ thủ +10 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.1.",
-      "icon": {
-        "url": "/html5/assets/m81314/original/ced3ae1746f9509595d4e391562fc409f4004e979b0b3c31396acdc020c302fc.png",
-        "width": 100,
-        "height": 100,
-        "sha256": "ced3ae1746f9509595d4e391562fc409f4004e979b0b3c31396acdc020c302fc"
-      },
-      "containerType": 3,
-      "maxCount": 1000,
-      "payments": [
-        {
-          "key": "primary",
-          "coinType": 3,
-          "price": 10,
-          "quantity": 1
-        }
-      ],
-      "canUseGift": true,
-      "autoUse": false,
-      "available": true
-    },
-    {
       "goodsId": 998005001,
       "itemId": 2005001,
       "tab": 6,
@@ -6706,6 +5653,171 @@
       },
       "containerType": 3,
       "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 975500002,
+      "itemId": 5500002,
+      "tab": 7,
+      "grantKind": "item",
+      "name": "Vòng Sáng Lam",
+      "description": "Trang trí tank — Hào quang vòng sáng lam.",
+      "icon": {
+        "url": "/html5/assets_m83/battle_halo/halo_15002_50d01aec7ad1244d.png",
+        "width": 1024,
+        "height": 995,
+        "sha256": "c5a7c9c80f3dddf060f5f3c34decefdfd1b5807a6518a4931ded9445d45af855",
+        "frame": {
+          "x": 1,
+          "y": 1,
+          "w": 153,
+          "h": 150
+        }
+      },
+      "containerType": 9,
+      "maxCount": 1,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 975500004,
+      "itemId": 5500004,
+      "tab": 7,
+      "grantKind": "item",
+      "name": "Quán Quân Team League",
+      "description": "Trang trí tank — Hào quang Quán Quân Team League.",
+      "icon": {
+        "url": "/html5/assets_m83/battle_halo/halo_15004_6f1d53a81e472ca0.png",
+        "width": 1024,
+        "height": 1010,
+        "sha256": "c384ba76243dca14c11a53199af4eb8df9b6af4843d391682111a2afa243a940",
+        "frame": {
+          "x": 1,
+          "y": 1,
+          "w": 165,
+          "h": 159
+        }
+      },
+      "containerType": 9,
+      "maxCount": 1,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 975500005,
+      "itemId": 5500005,
+      "tab": 7,
+      "grantKind": "item",
+      "name": "Vòng Sáng Tím",
+      "description": "Trang trí tank — Hào quang vòng sáng tím.",
+      "icon": {
+        "url": "/html5/assets_m83/battle_halo/halo_15005_d8948d940122776f.png",
+        "width": 1024,
+        "height": 1032,
+        "sha256": "0eee47036c6de37aa43746a90d5d4e08f3e79680e0e4a10899efe868eb09588b",
+        "frame": {
+          "x": 1,
+          "y": 1,
+          "w": 153,
+          "h": 170
+        }
+      },
+      "containerType": 9,
+      "maxCount": 1,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 975500006,
+      "itemId": 5500006,
+      "tab": 7,
+      "grantKind": "item",
+      "name": "Vòng Sáng Đỏ",
+      "description": "Trang trí tank — Hào quang vòng sáng đỏ.",
+      "icon": {
+        "url": "/html5/assets_m83/battle_halo/halo_15006_d217ec203ca0cf47.png",
+        "width": 1024,
+        "height": 995,
+        "sha256": "a52fd2c1d03cdc9f04177fe47a6ac9a6959333e7ca28912f9ae06f5b8f903c08",
+        "frame": {
+          "x": 1,
+          "y": 1,
+          "w": 153,
+          "h": 150
+        }
+      },
+      "containerType": 9,
+      "maxCount": 1,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 975500007,
+      "itemId": 5500007,
+      "tab": 7,
+      "grantKind": "item",
+      "name": "Vòng Sáng Vàng",
+      "description": "Trang trí tank — Hào quang vòng sáng vàng.",
+      "icon": {
+        "url": "/html5/assets_m83/battle_halo/halo_15007_8f6abbc7d3d909bb.png",
+        "width": 1024,
+        "height": 995,
+        "sha256": "d9eb5a37b973054576f4a77626dfdd964343472c85fb7b3e3950b411d7d4d865",
+        "frame": {
+          "x": 1,
+          "y": 1,
+          "w": 153,
+          "h": 150
+        }
+      },
+      "containerType": 9,
+      "maxCount": 1,
       "payments": [
         {
           "key": "primary",
@@ -10557,7 +9669,67 @@
       "container": 2,
       "stack_max": 9999,
       "nativeType": 27
+    },
+    "item:5500002": {
+      "key": "item:5500002",
+      "kind": "item",
+      "id": 5500002,
+      "category": "halo",
+      "name": "Vòng Sáng Lam",
+      "max_quantity": 1,
+      "unique": true,
+      "level": 0,
+      "container": 9,
+      "stack_max": 1
+    },
+    "item:5500004": {
+      "key": "item:5500004",
+      "kind": "item",
+      "id": 5500004,
+      "category": "halo",
+      "name": "Quán Quân Team League",
+      "max_quantity": 1,
+      "unique": true,
+      "level": 0,
+      "container": 9,
+      "stack_max": 1
+    },
+    "item:5500005": {
+      "key": "item:5500005",
+      "kind": "item",
+      "id": 5500005,
+      "category": "halo",
+      "name": "Vòng Sáng Tím",
+      "max_quantity": 1,
+      "unique": true,
+      "level": 0,
+      "container": 9,
+      "stack_max": 1
+    },
+    "item:5500006": {
+      "key": "item:5500006",
+      "kind": "item",
+      "id": 5500006,
+      "category": "halo",
+      "name": "Vòng sáng đỏ",
+      "max_quantity": 1,
+      "unique": true,
+      "level": 0,
+      "container": 9,
+      "stack_max": 1
+    },
+    "item:5500007": {
+      "key": "item:5500007",
+      "kind": "item",
+      "id": 5500007,
+      "category": "halo",
+      "name": "Vòng sáng vàng",
+      "max_quantity": 1,
+      "unique": true,
+      "level": 0,
+      "container": 9,
+      "stack_max": 1
     }
   },
-  "revision": "ff6ae5732232c39a5874dfe6a0f1db83166af2c3d1dbcc30681c2aaea7de20b3"
+  "revision": "2153dfedc6c86157b16acf663ed4b73dcff81cf7c945d0a2b189bea2582abbd3"
 }
