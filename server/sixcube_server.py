@@ -1918,6 +1918,8 @@ def start_sixcube(bind="0.0.0.0") -> None:
 
 
 if __name__ == "__main__":
+    import network_guard
+    network_guard.install()
     from server_logging import configure
     from storage_import import initialize
     configure()

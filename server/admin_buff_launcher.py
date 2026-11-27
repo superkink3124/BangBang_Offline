@@ -37,6 +37,8 @@ def check_runtime():
 
 
 def main():
+    import network_guard
+    network_guard.install()
     os.chdir(ROOT)
     check_runtime()
     print('Web buff local: http://127.0.0.1:18083/admin/buff/')

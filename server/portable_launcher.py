@@ -67,6 +67,8 @@ def project_lock(directory):
             msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
 
 def main():
+    import network_guard
+    network_guard.install()
     parser = argparse.ArgumentParser(description='BangBang portable')
     parser.add_argument('--no-browser', action='store_true')
     parser.add_argument('--check', action='store_true')
