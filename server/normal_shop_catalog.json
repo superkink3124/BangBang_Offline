@@ -41,7 +41,7 @@
         "sha256": "12fa91ba649445d3a18d975031926c64d6bf5bc62c8f2af192ee21db10fb3924"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -68,7 +68,7 @@
         "sha256": "1ebc5d3bfade8cfef1858476738f4fa6a496e4b49274d7f1fe15ba34abe53a75"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -101,7 +101,7 @@
         "sha256": "a585c23133301b8d2eb05cbd9c666fdbf785c2f4309d4645ccb0ceef8b33492b"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -129,7 +129,7 @@
         "sha256": "4f975e17d4fdb9b860cb74715944846a3180843846a9ad54a551cb676521c2b4"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -157,7 +157,7 @@
         "sha256": "4edb77ef0aebcb7b63d25e9edeb4cdb3d45230d0a0ce5a52dbf7580df23f2140"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1391,7 +1391,7 @@
         "sha256": "8075835fc6fd77af3e4c0d825c41d4898b71f5bbd640dd5c8701fe4f5a76faad"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1418,7 +1418,7 @@
         "sha256": "dadef0d52f734c9229813de730c5907f85a0640149aa21fefee1f89b06191433"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1445,7 +1445,7 @@
         "sha256": "5e0066fdab2528e2dddf186527cad6c13107e669750e5a4a864a63700f3c0894"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1472,7 +1472,7 @@
         "sha256": "fb742b71ab0a5fc5c1b3a1b70542924e7011e46fe1fe9d64a46fa4c66dc4dc68"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1499,7 +1499,7 @@
         "sha256": "07e8d6d1981bad887abc8eeca9fdb7038c2afe36be9b132b99271ba39cc7a052"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1526,7 +1526,7 @@
         "sha256": "4eda75d9e8dbbe3a179d8d1a345e0d8ec4b34896aa2bbfeee0fb72830a4f264d"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1554,7 +1554,7 @@
         "sha256": "e3a7d5d7fd68873f38da92d4003247a9bb554aed26ba20c54c3cab3286407933"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1581,7 +1581,7 @@
         "sha256": "0bc00b59bdd82f158bed979feb67a57f763b3e6a874c4a1114804fc3772f2cd3"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1608,7 +1608,7 @@
         "sha256": "ad368a4e6eb71bab7623c6e74114d059ab02b1288d9cae55b833dc583d62da32"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1635,7 +1635,7 @@
         "sha256": "0ef319071d6b4dd6ff63045ed4353eca4ed5511408288a1cb435199c93c7b03b"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1662,7 +1662,7 @@
         "sha256": "670c935324969b235889497563a471875e6babfa11206109e407f80ff3264cb0"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1689,7 +1689,7 @@
         "sha256": "3291cba86d79e1f766d3166eb1847e0182cb4700b0b10b6c18efead7e823ab8a"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1716,7 +1716,7 @@
         "sha256": "a798c2b1860ce45e584db4c7d873433ef7603f8c2377d48f7b8cf2a9aeeb5cd8"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1743,7 +1743,7 @@
         "sha256": "205fdc13c2fa78561e76bc62c2670ae7a1e4c56815a738b1493a28a2681589b5"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1770,7 +1770,7 @@
         "sha256": "480c0016618a757cef81a95cf679cfe8727eaef7875c9af3113a82610cd298c6"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1797,7 +1797,7 @@
         "sha256": "99161adb51838481be965cb6218f714a185801b3c001c16a9b33682391d34645"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1824,7 +1824,7 @@
         "sha256": "49c16ac3598d372719e97f423d266a0e71b3c852fb689aa634921cd5957fddc3"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1851,7 +1851,7 @@
         "sha256": "b92869b9217d29ae93e1c50625c7e2084b03b83d78d0bf7b6508516a830b13bc"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1878,7 +1878,7 @@
         "sha256": "d6ebaabe8c6a6dc11399c98493275eca606312f3f9807767a0503d35880f90d2"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1905,7 +1905,7 @@
         "sha256": "190734dd82707b5cf1ecddf3607fe3b6873f8f9014f3af0a4bb3922fa0bde360"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1932,7 +1932,7 @@
         "sha256": "e90104ee62b4a57f829797b215cb297944d43dc2c538f501d9e591385968d771"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1959,7 +1959,7 @@
         "sha256": "c3221b66087e27a35ebe5762b889dda4e398656653fea8d96906caaa5729c84c"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -1986,7 +1986,7 @@
         "sha256": "49861f8c28cd2071d7b0f4f00229a39c168f6be42f5216faf136594295de4593"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2013,7 +2013,7 @@
         "sha256": "3c9084a09149574197d4d954ded608a6ff06d21ccf92f32b56084425a4dee5a6"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2040,7 +2040,7 @@
         "sha256": "55f05bb79a72f14279e657311e3429d7bb98f80927d21db325e250f738e619f1"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2067,7 +2067,7 @@
         "sha256": "ba2303544436cb7aba6dcfae8710cfbbd36b32d13de99d4c95a0d6f863176ea3"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2094,7 +2094,7 @@
         "sha256": "00b739a70f565eb03ccadc750e3b6718955ed4b8d9428803c8611b7e734ccf02"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2121,7 +2121,7 @@
         "sha256": "daba211f2753974b9a5452c32fe0afb42b67bcab0331f27efa3792dd21644934"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2148,7 +2148,7 @@
         "sha256": "0f375d1f7b24959d640d27e9f5516ae722eefa7be3300b12bc1cf8e02ae47bc9"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2175,7 +2175,7 @@
         "sha256": "9a835e7eb7106f4295caf50337a29a1f2d9242693659f0980c6089d089cb3c47"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2202,7 +2202,7 @@
         "sha256": "688c672b42aa40b9e5d7baca236575f1c4db282a6290b9d85c74ca486213c142"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2229,7 +2229,7 @@
         "sha256": "d414cb6443034a32940dd6148f4c199794e5a983274b4b8512535e2863aa427b"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2256,7 +2256,7 @@
         "sha256": "ee9f3227ef296fbccdce026779e0ca062fd20b7e08e133623d42eba893d7660e"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2283,7 +2283,7 @@
         "sha256": "79abd6a79acdf2fe39ebcd001521831189c8199c80e146be0424bc7aec695f26"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2310,7 +2310,7 @@
         "sha256": "45b64e9475c0bccdd0c4682c5ac0ec81a4596d43d959b99c092fb2712175f1f8"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2337,7 +2337,7 @@
         "sha256": "9edb61f22c5a43fbd55df353345284ffa363538cf1bcceeb0c0a4ca8dfc399c3"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2364,7 +2364,7 @@
         "sha256": "340b96c77d0545c823184275403a85f539f4357f83808bab0c872db79767fcaf"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2391,7 +2391,7 @@
         "sha256": "9d0573caab81a7aa31f93abbd0dc1c54d79b2ce44a424b4a1fdf4effb4b3103a"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2418,7 +2418,7 @@
         "sha256": "9284dd1285e826eb29ac0d35343c962e64b7848a9829e3161ab6052869b0e5fd"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2445,7 +2445,7 @@
         "sha256": "44c74a195b0cbc1d113dc6e330ba9471f8d991dc1d6d5371c4e0c09925a03ebf"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2472,7 +2472,7 @@
         "sha256": "4cf2f0c3f50dd872244b699e1e89f5f3bef17965e5d51e95d8b9099f75655807"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2499,7 +2499,7 @@
         "sha256": "2a7fc1118f99f51fd0cafde1db142eb739eb59754f827ae11fded14254f09428"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2526,7 +2526,7 @@
         "sha256": "c938ed2f3e02edb71bae109ad71aa6233da01fe4dd6520a4b1cfbb27f463a06a"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2553,7 +2553,7 @@
         "sha256": "a45ae8303158b7dbc98050f66a46a59dbf39f8efc71536275b5f759dcb2f4399"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2580,7 +2580,7 @@
         "sha256": "c5799255e6b95f6db710da21a01f928bb78f6f55a73771a42edb029644ec0e0b"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2607,7 +2607,7 @@
         "sha256": "54cc12b84e2bc87d481a22aaf27849e2cf5a1d17c1f7b01533b5664e0fc15ba2"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2634,7 +2634,7 @@
         "sha256": "d9dfd7918ccb64f33b8edd45b0a2ce6bdeb2729b1d409386a590c0905dd698bb"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2661,7 +2661,7 @@
         "sha256": "2861be30fccf889b8ea6cf0176d555a2b5ddc493036c81b94cef6159c47eccac"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2688,7 +2688,7 @@
         "sha256": "717ad57587f37c8c6f72367b181b5bf040ac985be9556c8790632ceffd16a6e6"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2715,7 +2715,7 @@
         "sha256": "caf1bcd7fadb66c0821570bfc4a649ee6d0528949135849d9920139e33bf663d"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2742,7 +2742,7 @@
         "sha256": "ed19003fc0514c8c654b9a25e79870d759f1ba138e0c80c16f3a78772492eaf1"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2769,7 +2769,7 @@
         "sha256": "2c5ee8a995bf333c36f91f70ec7cf74b938c46a52691efe2bf1df2732bb5d2bb"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2796,7 +2796,7 @@
         "sha256": "daf09d317181a0fc6b7379c487a2f0f680ad40a4665f83d4d2bb704fa5de7338"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2823,7 +2823,7 @@
         "sha256": "2e0c6314040c978d65a3cb16f1cc57297197231c3ef164e54d48607c6d736932"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2850,7 +2850,7 @@
         "sha256": "c2ec996c78059ab120d90f78a009eb13f0523dec9589b92cd74e711518d9e5b2"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2877,7 +2877,7 @@
         "sha256": "518f3303b1ee1e135f4e76d8bc3bddad2c2c17321b147bd1aa005bbb78d89ae9"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2904,7 +2904,7 @@
         "sha256": "d4f9911d7d3b6853bdc6b861f7efc3902f3ee113c44625379d5c5047ac58d813"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2931,7 +2931,7 @@
         "sha256": "31741fa9354d04d17ddf9cff214bba16686cc4d3ed99775b72ed98c57c704230"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2958,7 +2958,7 @@
         "sha256": "1254d29853f8ee2b5eeb6fdf7666ac6cc4659d13e5b489277c4a1121522825f5"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -2985,7 +2985,7 @@
         "sha256": "11f2ce5f3da29754c6a3f0265c9f5d59626191d31dbb37df9f43ab129e13c2e6"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3012,7 +3012,7 @@
         "sha256": "a645e23190322101785e9ef81cc00f9d795316497be7777aa19cf6b46a530cd5"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3039,7 +3039,7 @@
         "sha256": "3cf3b2f88dcae52b81fc2122839c6076c8667b465ad6e5914f0784942040fc8f"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3066,7 +3066,7 @@
         "sha256": "a337344329dc15fa121cceb178aceba5e313aa63697f4e23004bdd5484d6edad"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3093,7 +3093,7 @@
         "sha256": "8dc8f0e48a2ef70ede49fd4e2773a95f06040766157b5c5694426d5c53f4d20d"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3120,7 +3120,7 @@
         "sha256": "cfadc0c3a7e6c7bb9878b037a192f6fe02e95216a367d0b1fb25f7a12dee680c"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3147,7 +3147,7 @@
         "sha256": "ca93546b0fe2ee3903a8da030a7395edfb1c135d82f8aaf02ca95d43381b2972"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3174,7 +3174,7 @@
         "sha256": "0bcbf01826ec264fd65b1e6ee24e5d6ff8d7929423e16f32e9ee7132a1fd5d23"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3201,7 +3201,7 @@
         "sha256": "001e5821d0f95237f5d546a809d56b7d9062ed39c07b8a5d9bc7552d439f3947"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3228,7 +3228,7 @@
         "sha256": "43b9d582dba5a96911783de96c9cafbd1046f0d982bb83cec7d66ec9bc934cd5"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3255,7 +3255,7 @@
         "sha256": "23706a6f2b640e3b1f7872f3a32287d3b9d1ae704a93e099307f4080b2edf300"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3282,7 +3282,7 @@
         "sha256": "49e4fed7acd3ea16a19d658cdd82979dc9a305bf964eda92ec5a845f0d23fce4"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3309,7 +3309,7 @@
         "sha256": "dd8c99f24262ef364e10ec963338c9e238f8d3044f5cf9b105a1042becd97340"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3336,7 +3336,7 @@
         "sha256": "184dce75237d5d59521673ae1ddda6e51c030e98778e3f780ba68d122c0d6b6b"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3363,7 +3363,7 @@
         "sha256": "75ae9b77fb5a65ea31c0faef2d4b903a73e4a42dee92be533b9b63582522c09e"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3390,7 +3390,7 @@
         "sha256": "89638d403cb20690a5f9631e495517248c09c4ddde1292646ba9f9e9af879110"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3417,7 +3417,7 @@
         "sha256": "465434b3ef8104d763d5001b7f3e57e6bb38e39fe1a50166e84691c76015713e"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3444,7 +3444,7 @@
         "sha256": "0bc00b59bdd82f158bed979feb67a57f763b3e6a874c4a1114804fc3772f2cd3"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3471,7 +3471,7 @@
         "sha256": "5b4fe72551b415751987c565861219793d092fcce9fcf59a3a2dbecd8dd4b849"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3498,7 +3498,7 @@
         "sha256": "05f5c69c6f49da1de87ccf67e96dea1d06ad6163eae63d6c034059469abd4bae"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3525,7 +3525,7 @@
         "sha256": "8df6f5d0e5b0075f7bbb37551e42388301aacb6f384dd7c9c3530602c7c58e21"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3552,7 +3552,7 @@
         "sha256": "642d4b550b29c4206024fc6af6a4644d6942072aa114b2d8b8f2796cefcaca63"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3579,7 +3579,7 @@
         "sha256": "74672bd64f96f80210cd02240fd998234ad9f85b6301e0fcc107798ecc897a04"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3606,7 +3606,7 @@
         "sha256": "ce1bd9517e63d138f5cfe580854c93f844eba9b062a4478c10bd02ec87e6e5c7"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3633,7 +3633,7 @@
         "sha256": "7ef66a3b17d78e2728b1733bc62430e08aa6c45788202c2184d229723de6b955"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3660,7 +3660,7 @@
         "sha256": "3b747a720208763e2a85d2d4f3ad754a175301e9924ca8206ae3482cc150cc53"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3687,7 +3687,7 @@
         "sha256": "955ad4ab5cfad06a5bcc00d6d7feee576801be7b27970e9acfabf589d34ee26c"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3714,7 +3714,7 @@
         "sha256": "42dda08bf05c365de7012d91f3b6a48d7aeb9eb4e751d8877070a330deb69aa2"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3741,7 +3741,7 @@
         "sha256": "995d61e74740f328ed58d32a1fa4aef9d2d8029b09115a397389b60a53caa982"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3768,7 +3768,7 @@
         "sha256": "6df7f7cc7731233d45bf0ba7efa64f22d9eea5bf49e4b87e979a7d4c9c0766ef"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3795,7 +3795,7 @@
         "sha256": "fb8593552cdfedf118e0fcc4d545350e24f86902d621b824915dbf9787ac77ff"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3822,7 +3822,7 @@
         "sha256": "ee41db5aabb16f38e4fe3f3c245ea17f6a57c47f5c69a64658ec930ed079bb91"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3849,7 +3849,7 @@
         "sha256": "cfcdb634a19a405bbdf2514cbbcac758d7611ae29b26ed10d31224393fbdf81f"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3876,7 +3876,7 @@
         "sha256": "77d1f985abe94ac1ac39aefa10b3496cde8f7b52eaf5cbd5504f9c61a9942a7b"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3903,7 +3903,7 @@
         "sha256": "841c91a0c43de1b99e0b3eda56485d2508cf001c762be229fbc6f683bb233d12"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3930,7 +3930,7 @@
         "sha256": "c41d461ad56ee21eec0de167df14084071343cc66eeaf74cba9836236bd767f0"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3957,7 +3957,7 @@
         "sha256": "2cede5d1948e33345326f494fa4181b670d28133bc061c0ac14f08bbefedb32a"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -3984,7 +3984,7 @@
         "sha256": "d53e3cc93bc460eac12084943ef2d0b4429a453c085c03a1c709bcdb753a6f2f"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -4011,7 +4011,7 @@
         "sha256": "4833cb31ef76c326a27706c6e321898a4225b42580589ebc4361749d3346a6bd"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -4038,12 +4038,12 @@
         "sha256": "e283c8a5f9378bc4c61324dc040edc10dc4560c5afa814183d8dea804d6ccfc8"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 102400,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4065,12 +4065,12 @@
         "sha256": "eef8efa36e3cc09301061dd9f87d7e20d3424e050464d7dbba2f64f7d2bea47a"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 51200,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4092,12 +4092,12 @@
         "sha256": "dbc3c1de82bc7520741c2a64cce6d01f66ce2492a1c1de3c3706b08650fc0b1b"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 25600,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4119,12 +4119,12 @@
         "sha256": "0be8bba6aaffa642349008758cdb4bcc6ac59be06c6608167160a570b48f6126"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 12800,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4146,12 +4146,12 @@
         "sha256": "9b442384d455d1f33bef6d252235d699e27d2ef655fe3761a7e45dd897c06d78"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 6400,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4173,12 +4173,12 @@
         "sha256": "7ed1f733576da85522c815318623e0b5b7434607e5d0c7e74d9a7f9a6added99"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 3200,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4200,12 +4200,12 @@
         "sha256": "4cbe504033a251c49c70cdd75445acceb3d5e111882505266fbc3e342f14d3dc"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 1600,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4227,12 +4227,12 @@
         "sha256": "10ae533846695bff7091245485b170a92e25861b74f332e3d498eb350eb953a6"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 800,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4254,12 +4254,12 @@
         "sha256": "342e8933a0a02b31ed4dc4b0aac0831a7505fb2c9e8d8566771d6b6db8bead7b"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 400,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4281,12 +4281,12 @@
         "sha256": "18e5ffc83c9dacbfcc900ab2a03b211c1415a64fee48b344e43a27ef5a068b56"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 200,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4308,12 +4308,12 @@
         "sha256": "c55f702ce1752bda9aebb6fedff89b33569a6c1a9957d5f3c3b6c825d1c86a52"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 100,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4335,12 +4335,12 @@
         "sha256": "aa62766c1c26dc83259d0f08e7e8b51ec5e42a8bad14e8111578a7d265cb6ba7"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 10240,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4362,12 +4362,12 @@
         "sha256": "cfc337cee9690464801196014c803dd5ce272e6e959050e93778829a8b7ae185"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 5120,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4389,12 +4389,12 @@
         "sha256": "a166fca5f2ba2937b482960d83b202480117cfff44002cb5c921ed0a9093aaf6"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 2560,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4416,12 +4416,12 @@
         "sha256": "68c8563a981234809c7d02e5bdd8117e9911d21ebfecb0a5e5986deab845d797"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 1280,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4443,12 +4443,12 @@
         "sha256": "998860d7a151389e834b160246d66254e2e4fdfd65a8cbf9a109829a5a164d11"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 640,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4470,12 +4470,12 @@
         "sha256": "9b02292b3066ce064e3b66bf8e74b3bc937ae05a5b66efca033402161328fd62"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 320,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4497,12 +4497,12 @@
         "sha256": "3c4d01d983489359e53f9e218e9a97cdbe26bcc1c830be37c6306bf25359784c"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 160,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4524,12 +4524,12 @@
         "sha256": "7ca8b2d2f045836f46e68b131b05a32fce25423e376491e9db096fbe3df05006"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 80,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4551,12 +4551,12 @@
         "sha256": "d1da5d0f37194adfb3fb41fd6b9cd22d758c40f3117c51135fc5563fff11b51e"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 40,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4578,12 +4578,12 @@
         "sha256": "11ba0796b9351e7966e7a3eb98b525a7cfbf95f698527d1148e1017723edb5d0"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 20,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4605,12 +4605,12 @@
         "sha256": "8db7154b42a461de3f000cf70ab2c600ae1a1300dbf869e6035b6806e64a5f63"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 5120,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4632,12 +4632,12 @@
         "sha256": "0122f2b83bd4bdbace221d546ce07451ab65a977b92c95ee1e271479306e06c6"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 2560,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4659,12 +4659,12 @@
         "sha256": "c841bd177bd0b702175491ff608898397989ecd3b6e812aee303c6f14ddb1a67"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 1280,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4686,12 +4686,12 @@
         "sha256": "4ed4c996c090f1239f1fe51951ad9a0d3bd165f8e521cd8912c31da7d28e3600"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
-          "coinType": 2,
-          "price": 32000,
+          "coinType": 3,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4713,12 +4713,12 @@
         "sha256": "4c22e6b9e641baaa61dc4f53298a3e58d536a1af0204a32c2ecdf6b042dd249f"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 640,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4740,12 +4740,12 @@
         "sha256": "6d84025d5fdace1ae3d76d50a914925abea0d8a79e00fa816f33decb2d712e3b"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 320,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4767,12 +4767,12 @@
         "sha256": "47f099f1007c5dfb65c1bce940e00325a6839aeb3e51e06df894f4fb82ec7de4"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 160,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4794,12 +4794,12 @@
         "sha256": "6056d1207a0eb61149bd21b865c35c79f6ad9e532f22da018d039c2da0277072"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 80,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4821,12 +4821,12 @@
         "sha256": "1044b752383b9dccaa11c681b772acee83ca96a009f7f95de56cac87d0606222"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 40,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4848,12 +4848,12 @@
         "sha256": "dee26186261fe7697a9879047ad99f036c8544856b29b9758c34dc3cce26441f"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 20,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4875,12 +4875,12 @@
         "sha256": "85fa3a16c29a2737308193cd5fa8e3ed3cd6a395c5254d01c25c5a79177ba576"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 1280,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4902,12 +4902,12 @@
         "sha256": "c6f4f6932f080e695a3d3ea97d6acd018c05c9ce36afe505a889b08de4b793f6"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 640,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4929,12 +4929,12 @@
         "sha256": "7094a552007d30da436590e9db6822d75850f16bbf81214dd5c30b990494780c"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 320,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4956,12 +4956,12 @@
         "sha256": "ef90b052ace9c51dc1d2722d04bc6a53fe92c4d0c4708bae33c1fae9ffc30483"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 160,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -4983,12 +4983,12 @@
         "sha256": "fb6c781ce45d9d3dc054a68d2ff2e5667b1107d9a6a11230fc6f5c68788634d9"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 80,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -5010,12 +5010,12 @@
         "sha256": "50aebdf65673872a7b146b9228d90df9e2643dde29c36b4d5c3c6084ffa2cf43"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 40,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -5037,12 +5037,12 @@
         "sha256": "fb7ac9415e8643e8234bc2b658a48843df670d7a44ba6ae4c044d0d5c806328e"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
           "coinType": 3,
-          "price": 20,
+          "price": 10,
           "quantity": 1
         }
       ],
@@ -5064,7 +5064,7 @@
         "sha256": "ced3ae1746f9509595d4e391562fc409f4004e979b0b3c31396acdc020c302fc"
       },
       "containerType": 3,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5091,7 +5091,7 @@
         "sha256": "457966ccbb0a9d3a0080b03c0c88484e825c2a2ada283a1f45a51e84f795011c"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5119,7 +5119,7 @@
         "sha256": "80ddca7066df4c0d0463e6a309a3ecb6cff10e898bd657533bb436cefbe07071"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5147,7 +5147,7 @@
         "sha256": "d274889345fd06e33108a87e306dfb47a27fa620231131b29b6096a77a0b473f"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5175,7 +5175,7 @@
         "sha256": "4639e62fbb2335e11e33ce3d3fee320cd0b777309df04df35e1a8b2a274f0832"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5203,7 +5203,7 @@
         "sha256": "17d1de557bc0dd3fd556d6b4a6b5716f640464466acf6a8c3bff8d422c130467"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5231,7 +5231,7 @@
         "sha256": "5aa8a89f5bbf1ff1bb477596bfe16a31fbd682a58593fa5be4dc83988f7546ea"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5259,7 +5259,7 @@
         "sha256": "019bf2388d886f2aa95830258b4bd53f3e7432659257a3aa804aade769ed2c64"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5287,7 +5287,7 @@
         "sha256": "267b719a0f9190f92bb7fb5be0c52b62e2c97ce9d34ffe5e14056cec779064d8"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5315,7 +5315,7 @@
         "sha256": "0ddc705158e521cad1fe06db5ccecdcc26ec02c4035858f4ecd1ed59109d6f96"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5343,7 +5343,7 @@
         "sha256": "3c286aa69bc4714dfaf589e1cc0deed4af172f61fa0765a7f7f0df6886cc4a25"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5371,7 +5371,7 @@
         "sha256": "b85c51030e060c8b8de253eb59ab1fd95ef16e1169efc94af7b3468aeb55ed71"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5399,7 +5399,7 @@
         "sha256": "d3200803b50affb7586f003b8788c3a4ba72bdb6ce97ac6ae80a8190c03def4f"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5427,7 +5427,7 @@
         "sha256": "c3f0d2aacd59a4180a0975dd641192260bc61a81fc83693bf19fbdccb96daabd"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5455,7 +5455,7 @@
         "sha256": "ea14c5fc4e8edc97ef1f1398aa9540eb2e52b164837c1c19f7c4d89faec2e40e"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5483,7 +5483,7 @@
         "sha256": "956c6775d6dc68c4a8b4446311355f6bd25e4fbbfda9d3a96278651cfbe00fb3"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5511,7 +5511,7 @@
         "sha256": "5aa5df42abf78044163829866c280b1bcf087b9294ec964596e6fd7fdbe41077"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5539,7 +5539,7 @@
         "sha256": "ce2f801813304670173b59e01ae52f82a6fbc2698df7b7c22ce780252fe202fe"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5567,7 +5567,7 @@
         "sha256": "ea14c5fc4e8edc97ef1f1398aa9540eb2e52b164837c1c19f7c4d89faec2e40e"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5595,7 +5595,7 @@
         "sha256": "826fc802643616babe7b5be04b9d9eb988c9772202f244db38cddd9d2273e274"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5623,7 +5623,7 @@
         "sha256": "4a4582dfe1b00c74bcb3138eaa452b14e570539755dba8ee663131c04f4d7e62"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5651,7 +5651,7 @@
         "sha256": "c0ba2353b279292a873cbb93f85fc015e0afd76156e2dcebfdfe2e15f0b421b2"
       },
       "containerType": 2,
-      "maxCount": 99,
+      "maxCount": 1000,
       "payments": [
         {
           "key": "primary",
@@ -5664,6 +5664,1059 @@
       "autoUse": false,
       "available": true,
       "boxId": 2005025
+    },
+    {
+      "goodsId": 963700001,
+      "itemId": 3700001,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Chip Siêu Dẫn No.1",
+      "description": "Trợ thủ +10 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.1.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/ced3ae1746f9509595d4e391562fc409f4004e979b0b3c31396acdc020c302fc.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "ced3ae1746f9509595d4e391562fc409f4004e979b0b3c31396acdc020c302fc"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963700002,
+      "itemId": 3700002,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Chip Siêu Dẫn No.2",
+      "description": "Trợ thủ +100 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.2.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/fb7ac9415e8643e8234bc2b658a48843df670d7a44ba6ae4c044d0d5c806328e.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "fb7ac9415e8643e8234bc2b658a48843df670d7a44ba6ae4c044d0d5c806328e"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963700003,
+      "itemId": 3700003,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Chip Siêu Dẫn No.3",
+      "description": "Trợ thủ +500 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.3.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/50aebdf65673872a7b146b9228d90df9e2643dde29c36b4d5c3c6084ffa2cf43.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "50aebdf65673872a7b146b9228d90df9e2643dde29c36b4d5c3c6084ffa2cf43"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963700004,
+      "itemId": 3700004,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Chip Siêu Dẫn No.4",
+      "description": "Trợ thủ +1000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.4.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/fb6c781ce45d9d3dc054a68d2ff2e5667b1107d9a6a11230fc6f5c68788634d9.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "fb6c781ce45d9d3dc054a68d2ff2e5667b1107d9a6a11230fc6f5c68788634d9"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963700005,
+      "itemId": 3700005,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Chip Siêu Dẫn No.5",
+      "description": "Trợ thủ +5000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.5.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/ef90b052ace9c51dc1d2722d04bc6a53fe92c4d0c4708bae33c1fae9ffc30483.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "ef90b052ace9c51dc1d2722d04bc6a53fe92c4d0c4708bae33c1fae9ffc30483"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963700006,
+      "itemId": 3700006,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Chip Siêu Dẫn No.6",
+      "description": "Trợ thủ +10000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.6.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/7094a552007d30da436590e9db6822d75850f16bbf81214dd5c30b990494780c.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "7094a552007d30da436590e9db6822d75850f16bbf81214dd5c30b990494780c"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963700007,
+      "itemId": 3700007,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Chip Siêu Dẫn No.7",
+      "description": "Trợ thủ +50000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.7.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/c6f4f6932f080e695a3d3ea97d6acd018c05c9ce36afe505a889b08de4b793f6.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "c6f4f6932f080e695a3d3ea97d6acd018c05c9ce36afe505a889b08de4b793f6"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963700008,
+      "itemId": 3700008,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Chip Siêu Dẫn No.8",
+      "description": "Trợ thủ +100000 điểm EXP, Chip Siêu Dẫn từ vật liệu quý, để lưu trữ tài liệu cơ mật, đánh số No.8.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/85fa3a16c29a2737308193cd5fa8e3ed3cd6a395c5254d01c25c5a79177ba576.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "85fa3a16c29a2737308193cd5fa8e3ed3cd6a395c5254d01c25c5a79177ba576"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800001,
+      "itemId": 3800001,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng lv1",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 1-10, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 1.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/dee26186261fe7697a9879047ad99f036c8544856b29b9758c34dc3cce26441f.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "dee26186261fe7697a9879047ad99f036c8544856b29b9758c34dc3cce26441f"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800002,
+      "itemId": 3800002,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng lv2",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 11-20, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 2.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/1044b752383b9dccaa11c681b772acee83ca96a009f7f95de56cac87d0606222.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "1044b752383b9dccaa11c681b772acee83ca96a009f7f95de56cac87d0606222"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800003,
+      "itemId": 3800003,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng Lv3",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 21-30, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 3.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/6056d1207a0eb61149bd21b865c35c79f6ad9e532f22da018d039c2da0277072.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "6056d1207a0eb61149bd21b865c35c79f6ad9e532f22da018d039c2da0277072"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800004,
+      "itemId": 3800004,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng Lv4",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 31-40, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 4.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/47f099f1007c5dfb65c1bce940e00325a6839aeb3e51e06df894f4fb82ec7de4.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "47f099f1007c5dfb65c1bce940e00325a6839aeb3e51e06df894f4fb82ec7de4"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800005,
+      "itemId": 3800005,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng Lv5",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 41-50, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 5.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/6d84025d5fdace1ae3d76d50a914925abea0d8a79e00fa816f33decb2d712e3b.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "6d84025d5fdace1ae3d76d50a914925abea0d8a79e00fa816f33decb2d712e3b"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800006,
+      "itemId": 3800006,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng Lv6",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 51-60, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 6.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/4c22e6b9e641baaa61dc4f53298a3e58d536a1af0204a32c2ecdf6b042dd249f.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "4c22e6b9e641baaa61dc4f53298a3e58d536a1af0204a32c2ecdf6b042dd249f"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800007,
+      "itemId": 3800007,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng Lv7",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 61-70, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 7.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/4ed4c996c090f1239f1fe51951ad9a0d3bd165f8e521cd8912c31da7d28e3600.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "4ed4c996c090f1239f1fe51951ad9a0d3bd165f8e521cd8912c31da7d28e3600"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800008,
+      "itemId": 3800008,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng Lv8",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 71-80, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 8.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/c841bd177bd0b702175491ff608898397989ecd3b6e812aee303c6f14ddb1a67.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "c841bd177bd0b702175491ff608898397989ecd3b6e812aee303c6f14ddb1a67"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800009,
+      "itemId": 3800009,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng Lv9",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 81-90, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 9.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/0122f2b83bd4bdbace221d546ce07451ab65a977b92c95ee1e271479306e06c6.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "0122f2b83bd4bdbace221d546ce07451ab65a977b92c95ee1e271479306e06c6"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963800010,
+      "itemId": 3800010,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Tinh Thể Siêu Năng Lv10",
+      "description": "Dùng cường hóa Trợ Thủ từ cấp 91-100, tinh thể từ khoáng vật quý, chứa năng lượng đáng sợ, cường độ năng lượng 10.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/8db7154b42a461de3f000cf70ab2c600ae1a1300dbf869e6035b6806e64a5f63.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "8db7154b42a461de3f000cf70ab2c600ae1a1300dbf869e6035b6806e64a5f63"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900001,
+      "itemId": 3900001,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.1",
+      "description": "Khi trợ thủ tăng 1 sao và 2 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.1.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/11ba0796b9351e7966e7a3eb98b525a7cfbf95f698527d1148e1017723edb5d0.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "11ba0796b9351e7966e7a3eb98b525a7cfbf95f698527d1148e1017723edb5d0"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900002,
+      "itemId": 3900002,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.2",
+      "description": "Khi trợ thủ tăng 3 sao và 4 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.2.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/d1da5d0f37194adfb3fb41fd6b9cd22d758c40f3117c51135fc5563fff11b51e.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "d1da5d0f37194adfb3fb41fd6b9cd22d758c40f3117c51135fc5563fff11b51e"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900003,
+      "itemId": 3900003,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.3",
+      "description": "Khi trợ thủ tăng 5 sao và 6 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.3",
+      "icon": {
+        "url": "/html5/assets/m81314/original/7ca8b2d2f045836f46e68b131b05a32fce25423e376491e9db096fbe3df05006.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "7ca8b2d2f045836f46e68b131b05a32fce25423e376491e9db096fbe3df05006"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900004,
+      "itemId": 3900004,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.4",
+      "description": "Khi trợ thủ tăng 7 sao và 8 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.4",
+      "icon": {
+        "url": "/html5/assets/m81314/original/3c4d01d983489359e53f9e218e9a97cdbe26bcc1c830be37c6306bf25359784c.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "3c4d01d983489359e53f9e218e9a97cdbe26bcc1c830be37c6306bf25359784c"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900005,
+      "itemId": 3900005,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.5",
+      "description": "Khi trợ thủ tăng 9 sao và 10 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.5",
+      "icon": {
+        "url": "/html5/assets/m81314/original/9b02292b3066ce064e3b66bf8e74b3bc937ae05a5b66efca033402161328fd62.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "9b02292b3066ce064e3b66bf8e74b3bc937ae05a5b66efca033402161328fd62"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900006,
+      "itemId": 3900006,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.6",
+      "description": "Khi trợ thủ tăng 11 sao và 12 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.6",
+      "icon": {
+        "url": "/html5/assets/m81314/original/998860d7a151389e834b160246d66254e2e4fdfd65a8cbf9a109829a5a164d11.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "998860d7a151389e834b160246d66254e2e4fdfd65a8cbf9a109829a5a164d11"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900007,
+      "itemId": 3900007,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.7",
+      "description": "Khi trợ thủ tăng 13 sao và 14 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.7",
+      "icon": {
+        "url": "/html5/assets/m81314/original/68c8563a981234809c7d02e5bdd8117e9911d21ebfecb0a5e5986deab845d797.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "68c8563a981234809c7d02e5bdd8117e9911d21ebfecb0a5e5986deab845d797"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900008,
+      "itemId": 3900008,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.8",
+      "description": "Khi trợ thủ tăng 15 sao và 16 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.8",
+      "icon": {
+        "url": "/html5/assets/m81314/original/a166fca5f2ba2937b482960d83b202480117cfff44002cb5c921ed0a9093aaf6.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "a166fca5f2ba2937b482960d83b202480117cfff44002cb5c921ed0a9093aaf6"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900009,
+      "itemId": 3900009,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.9",
+      "description": "Khi trợ thủ tăng 17 sao và 18 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.9",
+      "icon": {
+        "url": "/html5/assets/m81314/original/cfc337cee9690464801196014c803dd5ce272e6e959050e93778829a8b7ae185.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "cfc337cee9690464801196014c803dd5ce272e6e959050e93778829a8b7ae185"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 963900010,
+      "itemId": 3900010,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Nano Đông Lạnh No.10",
+      "description": "Khi trợ thủ tăng 19 sao và 20 sao, tỷ lệ tăng sao thành công tăng lên 10%, khi bỏ vào 1 vật phẩm, bỏ vào 2 cái tỷ lệ thành công tăng lên 40%, bỏ vào 3 cái tỷ lệ thành công tăng 90%, dịch đông lạnh kim loại đạt cấp Nano, thúc đẩy dung hợp kim loại, số No.10",
+      "icon": {
+        "url": "/html5/assets/m81314/original/aa62766c1c26dc83259d0f08e7e8b51ec5e42a8bad14e8111578a7d265cb6ba7.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "aa62766c1c26dc83259d0f08e7e8b51ec5e42a8bad14e8111578a7d265cb6ba7"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964000001,
+      "itemId": 4000001,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Máy Lưu Trữ Thông Tin",
+      "description": "用于转移小助手星级，强化等级，等级。精密的结构可以保证储存信息的安全。",
+      "icon": {
+        "url": "/html5/assets/m81314/original/c55f702ce1752bda9aebb6fedff89b33569a6c1a9957d5f3c3b6c825d1c86a52.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "c55f702ce1752bda9aebb6fedff89b33569a6c1a9957d5f3c3b6c825d1c86a52"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400001,
+      "itemId": 4400001,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.1",
+      "description": "Vật liệu tăng 1 sao và 2 sao cho Trợ Thủ Tank, hạt nhân tương thích mạnh.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/18e5ffc83c9dacbfcc900ab2a03b211c1415a64fee48b344e43a27ef5a068b56.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "18e5ffc83c9dacbfcc900ab2a03b211c1415a64fee48b344e43a27ef5a068b56"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400002,
+      "itemId": 4400002,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.2",
+      "description": "Vật liệu tăng 3 sao và 4 sao cho Trợ Thủ, hạt nhân năng lượng tương thích mạnh.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/342e8933a0a02b31ed4dc4b0aac0831a7505fb2c9e8d8566771d6b6db8bead7b.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "342e8933a0a02b31ed4dc4b0aac0831a7505fb2c9e8d8566771d6b6db8bead7b"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400003,
+      "itemId": 4400003,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.3",
+      "description": "Vật liệu tăng 5 sao và 6 sao cho Trợ Thủ, hạt nhân năng lượng tương thích mạnh.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/10ae533846695bff7091245485b170a92e25861b74f332e3d498eb350eb953a6.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "10ae533846695bff7091245485b170a92e25861b74f332e3d498eb350eb953a6"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400004,
+      "itemId": 4400004,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.4",
+      "description": "Vật liệu tăng 7 sao và 8 sao cho Trợ Thủ, hạt nhân năng lượng tương thích mạnh.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/4cbe504033a251c49c70cdd75445acceb3d5e111882505266fbc3e342f14d3dc.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "4cbe504033a251c49c70cdd75445acceb3d5e111882505266fbc3e342f14d3dc"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400005,
+      "itemId": 4400005,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.5",
+      "description": "Vật liệu tăng 9 sao và 10 sao cho Trợ Thủ, hạt nhân năng lượng tương thích mạnh.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/7ed1f733576da85522c815318623e0b5b7434607e5d0c7e74d9a7f9a6added99.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "7ed1f733576da85522c815318623e0b5b7434607e5d0c7e74d9a7f9a6added99"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400006,
+      "itemId": 4400006,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.6",
+      "description": "Vật liệu tăng 11 sao và 12 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/9b442384d455d1f33bef6d252235d699e27d2ef655fe3761a7e45dd897c06d78.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "9b442384d455d1f33bef6d252235d699e27d2ef655fe3761a7e45dd897c06d78"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400007,
+      "itemId": 4400007,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.7",
+      "description": "Vật liệu tăng 13 sao và 14 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/0be8bba6aaffa642349008758cdb4bcc6ac59be06c6608167160a570b48f6126.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "0be8bba6aaffa642349008758cdb4bcc6ac59be06c6608167160a570b48f6126"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400008,
+      "itemId": 4400008,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.8",
+      "description": "Vật liệu tăng 15 sao và 16 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/dbc3c1de82bc7520741c2a64cce6d01f66ce2492a1c1de3c3706b08650fc0b1b.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "dbc3c1de82bc7520741c2a64cce6d01f66ce2492a1c1de3c3706b08650fc0b1b"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400009,
+      "itemId": 4400009,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.9",
+      "description": "Vật liệu tăng 17 sao và 18 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/eef8efa36e3cc09301061dd9f87d7e20d3424e050464d7dbba2f64f7d2bea47a.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "eef8efa36e3cc09301061dd9f87d7e20d3424e050464d7dbba2f64f7d2bea47a"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
+    },
+    {
+      "goodsId": 964400010,
+      "itemId": 4400010,
+      "tab": 6,
+      "grantKind": "item",
+      "name": "Hạt Nhân Vạn Năng No.10",
+      "description": "Vật liệu tăng 19 sao và 20 sao cho Trợ Thủ Tank, nguồn độc lực của trợ thủ.",
+      "icon": {
+        "url": "/html5/assets/m81314/original/e283c8a5f9378bc4c61324dc040edc10dc4560c5afa814183d8dea804d6ccfc8.png",
+        "width": 100,
+        "height": 100,
+        "sha256": "e283c8a5f9378bc4c61324dc040edc10dc4560c5afa814183d8dea804d6ccfc8"
+      },
+      "containerType": 3,
+      "maxCount": 1000,
+      "payments": [
+        {
+          "key": "primary",
+          "coinType": 3,
+          "price": 10,
+          "quantity": 1
+        }
+      ],
+      "canUseGift": true,
+      "autoUse": false,
+      "available": true
     }
   ],
   "boxes": {
@@ -9506,5 +10559,5 @@
       "nativeType": 27
     }
   },
-  "revision": "dc39dc77190e11116b44d482805fe5f9813478c6f0a6ea6210b8ab8127b2001e"
+  "revision": "ff6ae5732232c39a5874dfe6a0f1db83166af2c3d1dbcc30681c2aaea7de20b3"
 }

@@ -129,22 +129,24 @@ export function companionFeedQuote(tables, item, booster, chip, bag = chip ? [ch
   const stacks = chip ? bag.filter(value => value.templateId === chip.templateId && value.count > 0
     && value.lifeTime === 0 && Number.isInteger(value.extFlag) && (value.extFlag & ~17) === 0) : [];
   const available = stacks.reduce((sum, value) => sum + integer(value.count), 0);
-  const amount = remaining && gain > 0 ? Math.ceil(remaining / gain) : 0;
-  const remainder = progress.exp + amount * gain - need;
+  const levelUpAmount = remaining && gain > 0 ? Math.ceil(remaining / gain) : 0;
+  const enoughForLevel = available >= levelUpAmount;
+  const amount = enoughForLevel ? levelUpAmount : available;
+  const nextLevel = enoughForLevel ? progress.level + 1 : progress.level;
+  const remainder = enoughForLevel ? progress.exp + amount * gain - need : progress.exp + amount * gain;
   let reason = '';
   if (progress.level >= cap) reason = 'Đã đạt cấp tối đa; không tiêu chip.';
   else if (need <= 0) reason = 'Thiếu cấu hình EXP; không gửi yêu cầu.';
   else if (integer(item.extFlag) & 2) reason = 'Trợ thủ đang khóa bảo vệ; chưa tiêu chip hoặc EXP.';
   else if (!Number.isInteger(item.extFlag) || (item.extFlag & ~49) !== 0 || item.lifeTime !== 0)
     reason = 'Trợ thủ có thời hạn/trạng thái chưa hỗ trợ; chưa tiêu chip hoặc EXP.';
-  else if (remaining && (!chip || integer(chip.count) < 1 || integer(row?.nType) !== 37 || gain <= 0
+  else if (remaining && (!chip || integer(chip.count) < 1 || available < 1 || integer(row?.nType) !== 37 || gain <= 0
     || chip.lifeTime !== 0 || (integer(chip.extFlag) & ~17) !== 0))
     reason = 'Chọn chip EXP không khóa, còn trong túi nguyên liệu.';
-  else if (amount > available) reason = `Cần ${amount.toLocaleString('vi-VN')} chip, có ${available.toLocaleString('vi-VN')}; chưa tiêu chip hoặc EXP.`;
   else if (!Number.isSafeInteger(remainder) || remainder < 0 || remainder > 0x7fffffff) reason = 'EXP dư vượt miền an toàn; chưa tiêu chip.';
-  const discardedExp = progress.level + 1 === cap ? Math.max(0, remainder) : 0;
-  return {allowed: !reason, reason, cap, gain, need, exp: progress.exp, amount, available, remainder: remainder - discardedExp, discardedExp,
-    nextLevel: progress.level + 1, nextNeed: integer(tables.levels.get(progress.level + 1)?.iExp)};
+  const discardedExp = nextLevel === cap ? Math.max(0, remainder) : 0;
+  return {allowed: !reason, reason, cap, gain, need, exp: progress.exp, amount, levelUpAmount, available, remainder: remainder - discardedExp, discardedExp,
+    nextLevel, nextNeed: integer(tables.levels.get(nextLevel)?.iExp)};
 }
 
 export function companionRateBonus(tables, bag, rank, materialUuids = []) {

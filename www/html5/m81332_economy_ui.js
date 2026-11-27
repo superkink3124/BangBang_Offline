@@ -122,6 +122,8 @@ export class M81332EconomyDialog{
 }
 export function economyReceiptText(receipt){
   const q=receipt?.quote;if(!q)return 'Đã đồng bộ túi và ví theo máy chủ.';
-  if(q.kind==='feed')return `Đã tăng đúng 1 cấp: ${q.previous_level} → ${q.current_level}, dùng ${numberText(q.required_count)} chip; ${q.discarded_exp?`đã bỏ ${numberText(q.discarded_exp)} EXP dư theo xác nhận`:`giữ ${numberText(q.current_exp)} EXP dư`}.`;
+  if(q.kind==='feed')return q.current_level===q.previous_level
+    ?`Đã cộng ${numberText(q.required_count*q.chip_exp)} EXP (cấp ${q.current_level}: ${numberText(q.current_exp)}/${numberText(q.exp_threshold)}), dùng ${numberText(q.required_count)} chip.`
+    :`Đã tăng đúng 1 cấp: ${q.previous_level} → ${q.current_level}, dùng ${numberText(q.required_count)} chip; ${q.discarded_exp?`đã bỏ ${numberText(q.discarded_exp)} EXP dư theo xác nhận`:`giữ ${numberText(q.current_exp)} EXP dư`}.`;
   return `${q.kind==='sell'?'Đã bán':'Đã tách'} ${numberText(q.items.reduce((n,row)=>n+row.quantity,0))} ${q.kind==='sell'?'vật phẩm/nguyên liệu':'trợ thủ'}, nhận ${numberText(q.gold_xu)} Xu vàng theo biên nhận máy chủ.`;
 }

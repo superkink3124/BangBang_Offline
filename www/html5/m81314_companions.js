@@ -729,7 +729,9 @@ export class M81314Companions {
     this.statComparison(detail, item, after, config);
     const material = this.labMaterial(this.chip, {className: 'helper-feed-material', target: 'feed',
       count: this.chip ? numberText(this.chip.count) : '', placeholder: 'VẬT LIỆU\nTĂNG CẤP',
-      label: this.chip ? this.name(this.chip) + ' — có ' + quote.available + ', cần ' + quote.amount + ' để tăng 1 cấp' : 'Chọn chip EXP'});
+      label: this.chip ? this.name(this.chip) + (quote.nextLevel === item.level && quote.allowed
+        ? ` — có ${quote.available}/${quote.levelUpAmount} để lên cấp; cộng ${numberText(quote.amount * quote.gain)} EXP`
+        : ' — có ' + quote.available + ', cần ' + quote.levelUpAmount + ' để tăng 1 cấp') : 'Chọn chip EXP'});
     detail.append(material);
     const progress = element('div', null, 'helper-exp-progress');
     progress.append(this.art('helper.exp_bar', 'helper-exp-art'));
@@ -737,9 +739,11 @@ export class M81314Companions {
     const fill = element('span', null, 'helper-exp-fill'); fill.style.width = Math.round(366 * fraction) + 'px';
     const text = item.level >= quote.cap ? 'EXP  Tối đa' : 'EXP  ' + Math.floor(fraction * 100) + '%  ' + numberText(item.exp) + '/' + numberText(quote.need);
     progress.append(fill, element('span', text, 'helper-exp-text')); detail.append(progress);
-    const caption=quote.allowed||quote.amount>0
-      ?`Lên 1 cấp: ${numberText(quote.amount)} chip · ${quote.discardedExp ? `Bỏ ${numberText(quote.discardedExp)} EXP dư nếu đồng ý` : `Giữ ${numberText(Math.max(0,quote.remainder))} EXP dư`}`
-      :item.level>=quote.cap?'Đã đạt cấp tối đa.':'Chọn chip EXP để xem số lượng lên 1 cấp.';
+    const caption=quote.allowed&&quote.nextLevel===item.level
+      ?`Cộng ${numberText(quote.amount * quote.gain)} EXP (dùng ${numberText(quote.amount)}/${numberText(quote.levelUpAmount)} chip · ${numberText(quote.remainder)}/${numberText(quote.need)} EXP)`
+      :quote.allowed||quote.levelUpAmount>0
+        ?`Lên 1 cấp: ${numberText(quote.levelUpAmount)} chip · ${quote.discardedExp ? `Bỏ ${numberText(quote.discardedExp)} EXP dư nếu đồng ý` : `Giữ ${numberText(Math.max(0,quote.remainder))} EXP dư`}`
+        :item.level>=quote.cap?'Đã đạt cấp tối đa.':'Chọn chip EXP để xem số lượng lên 1 cấp.';
     detail.append(element('p', caption, 'helper-preview-caption'),
       this.nativeButton('Tăng đúng 1 cấp', () => this.feed(), {word: 'helper.btn_word_upgrade_t',
         disabled: !this.mutable || !quote.allowed, className: 'helper-lab-confirm', testId: 'companion-feed'}));

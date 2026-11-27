@@ -32,9 +32,9 @@ def initialize():
     cosmetic_shop.initialize()
     crystals.initialize()
     with storage.connection(write=True) as db:
-        # Approved 15/10: keep all 79 existing Vua36 items and expose 90 slots.
+        # Keep all existing Vua36 items and expose 450 slots (10 pages).
         db.execute('INSERT INTO settings(name,value) VALUES (?,?) ON CONFLICT(name) DO NOTHING',
-                   (f'inventory_slots:{storage.PROFILE_ID}', '90'))
+                   (f'inventory_slots:{storage.PROFILE_ID}', '450'))
         db.execute('CREATE TABLE IF NOT EXISTS characters ('
                    'profile_id INTEGER PRIMARY KEY REFERENCES worlds(profile_id),'
                    'username TEXT UNIQUE NOT NULL REFERENCES users(username))')

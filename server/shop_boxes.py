@@ -98,3 +98,85 @@ def select(values):
     if not pool:
         raise RewardError('box_config', 'Nhánh phần thưởng chưa có cấu hình hợp lệ.')
     return pool[0] if len(pool) == 1 else pool[secrets.randbelow(len(pool))]
+
+
+def plans_batch(db, box, ref, available, quantity):
+    """Preflight opening `quantity` boxes atomically before drawing randomness."""
+    if quantity <= 1:
+        return plans(db, box, ref, available)
+    if box['mode'] == 'fixed':
+        scaled = [dict(row, quantity=row['quantity'] * quantity) for row in box['fixed_rewards']]
+        for row in scaled:
+            descriptor = available.get(row['kind'] + ':' + str(row['id']), {})
+            if row['kind'] == 'item' and descriptor.get('container') == ref['container']:
+                raise RewardError('box_config', 'Hộp có phần thưởng cùng ngăn chưa được kiểm tra; chưa mở hộp.')
+        try:
+            value = mail_rewards.plan(db, storage.profile_id(), scaled, available)
+        except RewardError as exc:
+            if exc.code == 'bag_full':
+                raise RewardError('bag_full',
+                                  'Cần đủ chỗ cho mọi phần thưởng có thể nhận. Dọn túi rồi mở lại; '
+                                  'hộp được giữ nguyên.', exc.details) from exc
+            if exc.code == 'wallet_overflow':
+                raise RewardError('wallet_overflow', 'Ví sẽ vượt giới hạn; hộp được giữ nguyên.') from exc
+            raise
+        item = economy_actions._lookup(value['containers'], ref)
+        economy_actions._protection(item)
+        if item['count'] < quantity:
+            raise RewardError('quantity_invalid', 'Số lượng hộp trong túi không đủ.')
+        item['count'] -= quantity
+        if item['count'] == 0:
+            value['containers'][str(ref['container'])].remove(item)
+        return [dict(outcome='fixed', value=value)]
+    values = plans(db, box, ref, available)
+    for row in box['material_rewards']:
+        scaled = [dict(row, quantity=row['quantity'] * quantity)]
+        try:
+            mail_rewards.plan(db, storage.profile_id(), scaled, available)
+        except RewardError as exc:
+            if exc.code == 'bag_full':
+                raise RewardError('bag_full',
+                                  'Cần đủ chỗ cho mọi phần thưởng có thể nhận. Dọn túi rồi mở lại; '
+                                  'hộp được giữ nguyên.', exc.details) from exc
+            if exc.code == 'wallet_overflow':
+                raise RewardError('wallet_overflow', 'Ví sẽ vượt giới hạn; hộp được giữ nguyên.') from exc
+            raise
+    return values
+
+
+def select_batch(db, box, ref, available, quantity):
+    """Draw `quantity` independent outcomes and return one atomic plan."""
+    if box['mode'] == 'fixed':
+        return plans_batch(db, box, ref, available, quantity)[0]
+    main_norm = mail_rewards.normalize(box['main_rewards'], available)
+    mat_norm = mail_rewards.normalize(box['material_rewards'], available)
+    owned_unique = set()
+    merged = {}
+    won_main = False
+    for _ in range(quantity):
+        available_main = [
+            (raw, norm) for raw, norm in zip(box['main_rewards'], main_norm)
+            if not (norm['unique'] and (norm['kind'], norm['id']) in owned_unique)
+        ]
+        hit_main = bool(available_main) and secrets.randbelow(100) < 10
+        if hit_main:
+            won_main = True
+            raw, norm = available_main[0] if len(available_main) == 1 else available_main[secrets.randbelow(len(available_main))]
+            if norm['unique']:
+                owned_unique.add((norm['kind'], norm['id']))
+        else:
+            raw = box['material_rewards'][0] if len(box['material_rewards']) == 1 else box['material_rewards'][secrets.randbelow(len(box['material_rewards']))]
+        key = (raw['kind'], raw['id'])
+        if key in merged:
+            merged[key]['quantity'] += raw['quantity']
+        else:
+            merged[key] = deepcopy(raw)
+    value = mail_rewards.plan(db, storage.profile_id(), list(merged.values()), available)
+    item = economy_actions._lookup(value['containers'], ref)
+    economy_actions._protection(item)
+    if item['count'] < quantity:
+        raise RewardError('quantity_invalid', 'Số lượng hộp trong túi không đủ.')
+    item['count'] -= quantity
+    if item['count'] == 0:
+        value['containers'][str(ref['container'])].remove(item)
+    return dict(outcome='main' if won_main else 'material', value=value)

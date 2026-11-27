@@ -264,21 +264,31 @@ def plan(db, intent):
             gain = this_gain
             available += chip['count']
             chips.append((ref, chip))
-        if remaining and not chips:
-            raise RewardError('chip_missing', 'Chọn loại chip EXP để lên đúng một cấp.')
+        if remaining and (not chips or available <= 0):
+            raise RewardError('chip_missing', 'Chọn loại chip EXP để tăng cấp hoặc cộng EXP.')
         required = (remaining + gain - 1) // gain if remaining else 0
-        if required > available:
-            raise RewardError('chips_insufficient', f'Cần {required:,} chip để lên một cấp, hiện có {available:,}; chưa tiêu chip hoặc EXP.',
-                              dict(required_count=required, available_count=available, exp_needed=remaining))
-        remainder = experience + required * gain - need
-        if remainder > MAX_INT:
-            raise RewardError('exp_overflow', 'EXP dư vượt miền native; chưa tiêu chip.')
-        discarded = remainder if old + 1 == cap else 0
-        if intent.get('discard_exp', 0) != discarded:
-            raise RewardError('cap_remainder', f'Cần xác nhận bỏ {discarded:,} EXP dư ở cấp tối đa; chưa tiêu chip.',
-                              dict(required_count=required, available_count=available, excess_exp=discarded, exp_needed=remaining))
-        remainder -= discarded
-        left = required
+        if required <= available:
+            used = required
+            next_level = old + 1
+            remainder = experience + used * gain - need
+            if remainder > MAX_INT:
+                raise RewardError('exp_overflow', 'EXP dư vượt miền native; chưa tiêu chip.')
+            discarded = remainder if next_level == cap else 0
+            if intent.get('discard_exp', 0) != discarded:
+                raise RewardError('cap_remainder', f'Cần xác nhận bỏ {discarded:,} EXP dư ở cấp tối đa; chưa tiêu chip.',
+                                  dict(required_count=used, available_count=available, excess_exp=discarded, exp_needed=remaining))
+            remainder -= discarded
+        else:
+            used = available
+            next_level = old
+            remainder = experience + used * gain
+            if remainder > MAX_INT:
+                raise RewardError('exp_overflow', 'EXP dư vượt miền native; chưa tiêu chip.')
+            discarded = 0
+            if intent.get('discard_exp', 0) != 0:
+                raise RewardError('cap_remainder', 'Không có EXP dư cần bỏ; chưa tiêu chip.',
+                                  dict(required_count=used, available_count=available, excess_exp=0, exp_needed=remaining))
+        left = used
         for ref, chip in chips:
             take = min(left, chip['count'])
             if take:
@@ -287,10 +297,10 @@ def plan(db, intent):
                 left -= take
                 if chip['count'] == 0:
                     containers['3'].remove(chip)
-        pet['level'], pet['exp'] = old + 1, remainder
-        quote.update(helper_uuid=pet['uuid'], helper_name=_label(pet, items), previous_level=old, current_level=old + 1,
+        pet['level'], pet['exp'] = next_level, remainder
+        quote.update(helper_uuid=pet['uuid'], helper_name=_label(pet, items), previous_level=old, current_level=next_level,
                      previous_exp=experience, current_exp=remainder, discarded_exp=discarded, exp_threshold=need, chip_exp=gain,
-                     required_count=required, available_count=available, next_exp_threshold=levels.get(old + 1, 0), cap=cap)
+                     required_count=used, available_count=available, next_exp_threshold=levels.get(next_level, 0), cap=cap)
     return dict(before=before, containers=containers, wallet=wallet, profile=profile, quote=quote, revision=revision)
 
 

@@ -30,7 +30,7 @@ from storage_import import garage_payload
 
 REQUEST, REPLY, VERSION = 60008, 60009, 1
 MAX_INT = 0x7fffffff
-MAX_QUANTITY, MAX_REQUEST_BYTES, MAX_REPLY_BYTES, PREVIEW_SECONDS = 99, 32768, 60000, 120
+MAX_QUANTITY, MAX_REQUEST_BYTES, MAX_REPLY_BYTES, PREVIEW_SECONDS = 1000, 32768, 60000, 120
 CATALOG_PATH = Path(__file__).with_name('normal_shop_catalog.json')
 COINS = {1: ('cash', 0), 2: ('golden', 1), 3: ('gift', 2)}
 _ID = re.compile(r'^[A-Za-z0-9_-]{1,64}$')
@@ -58,12 +58,18 @@ def canonical(value):
             raise RewardError('intent_invalid', 'Mã hàng, cách trả hoặc số lượng mua không hợp lệ.')
         return dict(kind='buy', goods_id=value['goods_id'], payment=value['payment'], quantity=value['quantity'])
     if value.get('kind') == 'open_box':
-        if set(value) != {'kind', 'item'}:
+        if set(value) not in ({'kind', 'item'}, {'kind', 'item', 'quantity'}):
             raise RewardError('intent_invalid', 'Thao tác mở hộp chứa trường ngoài hợp đồng.')
         ref = economy_actions._ref(value['item'])
         if ref['container'] != 2:
             raise RewardError('container_blocked', 'Chỉ mở hộp được hỗ trợ trong ngăn Vật phẩm.')
-        return dict(kind='open_box', item=ref)
+        quantity = value.get('quantity', 1)
+        if not _integer(quantity, 1, MAX_QUANTITY):
+            raise RewardError('intent_invalid', 'Số lượng mở hộp không hợp lệ.')
+        result = dict(kind='open_box', item=ref)
+        if quantity > 1:
+            result['quantity'] = quantity
+        return result
     raise RewardError('intent_invalid', 'Thao tác shop chưa được hỗ trợ.')
 
 
@@ -308,15 +314,18 @@ def plan(db, intent):
                      rewards=[_descriptor(row, available) for row in value['rewards']])
         return dict(revision=revision, quote=quote, values=[dict(outcome='purchase', value=value)], available=available)
     ref = intent['item']
+    quantity = intent.get('quantity', 1)
     box = source['boxes'].get(str(ref['template_id']))
     if box is None:
         raise RewardError('box_unsupported', 'Vật phẩm này chưa có cơ chế mở hộp được hỗ trợ.')
     item = economy_actions._lookup(before['containers'], ref)
     economy_actions._protection(item)
-    values = shop_boxes.plans(db, box, ref, available)
+    if item['count'] < quantity:
+        raise RewardError('quantity_invalid', 'Số lượng hộp trong túi không đủ.')
+    values = shop_boxes.plans_batch(db, box, ref, available, quantity)
     quote = dict(kind='open_box', profile_id=storage.profile_id(), policy='all_or_nothing', item_id=box['itemId'],
-                 name=box['name'], quantity=1, box=_public_box(box, available))
-    return dict(revision=revision, quote=quote, values=values, available=available)
+                 name=box['name'], quantity=quantity, box=_public_box(box, available))
+    return dict(revision=revision, quote=quote, values=values, available=available, box=box)
 
 
 def _proof(context, operation_id, intent, value, expires):
@@ -363,7 +372,12 @@ def apply(state, body, db, context):
                         or not now <= proof['expires'] <= now + PREVIEW_SECONDS
                         or not hmac.compare_digest(proof['token'], expected['token'])):
                     raise RewardError('preview_stale', 'Xác nhận đã hết hạn hoặc túi/tiền/danh mục đã đổi; chưa tiêu gì. Hãy xem trước lại.')
-                chosen = value['values'][0] if request['intent']['kind'] == 'buy' else shop_boxes.select(value['values'])
+                if request['intent']['kind'] == 'buy':
+                    chosen = value['values'][0]
+                else:
+                    qty = request['intent'].get('quantity', 1)
+                    chosen = shop_boxes.select(value['values']) if qty == 1 else shop_boxes.select_batch(
+                        db, value['box'], request['intent']['item'], value['available'], qty)
                 native = mail_rewards.commit_plan(db, state, chosen['value'])
                 receipt = dict(operation_id=operation_id, profile_id=storage.profile_id(), intent_hash=digest(request['intent']),
                                committed_at=now, quote=value['quote'], outcome=chosen['outcome'],

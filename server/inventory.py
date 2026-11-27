@@ -8,6 +8,7 @@ import time
 import storage
 
 SETTING = 'inventory'
+DEFAULT_GROCERY_SLOTS = 450  # 10 pages * 45 slots per page
 FIELDS = ('template_id', 'life_time', 'ext_flag', 'count', 'level', 'up_level',
           'exp', 'rank', 'up_cost', 'rank_cost', 'create_time', 'slot_no')
 ITEM = struct.Struct('<IIIiBBiBiiIh')
@@ -16,7 +17,7 @@ ITEM = struct.Struct('<IIIiBBiBiiIh')
 def grocery_capacity(db):
     row = db.execute('SELECT value FROM settings WHERE name=?',
                      (f'inventory_slots:{storage.profile_id()}',)).fetchone()
-    return int(row[0]) if row else 45
+    return max(DEFAULT_GROCERY_SLOTS, int(row[0])) if row else DEFAULT_GROCERY_SLOTS
 
 
 def parse_list(payload):
