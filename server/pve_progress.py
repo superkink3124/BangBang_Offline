@@ -55,14 +55,10 @@ def map_progress(data, map_id, *, difficulty=0):
 
 def unlocked(data, map_id):
     try:
-        normal, difficulty = resolve_request(map_id)
+        resolve_request(map_id)
     except ValueError:
         return False
-    if difficulty:
-        # Complete this exact normal stage first. A hard win does not skip a
-        # normal stage, retroactively grant clears, or unlock special/co-op maps.
-        return map_progress(data, normal)['clears'] > 0
-    return normal==201 or map_progress(data,MAPS[MAPS.index(normal)-1])['clears']>0
+    return True
 
 
 def city_body(data):

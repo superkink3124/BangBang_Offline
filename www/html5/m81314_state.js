@@ -25,7 +25,7 @@ export function applyPvePacket(state,packet,{isPve=false}={}){
 }
 export const cityUnlocked=city=>!!city&&(city.flags&15)===15;
 export const cityCleared=(city,hard=false)=>!!city&&(city.flags&(hard?32:16))!==0;
-export const cityHardUnlocked=city=>cityUnlocked(city)&&cityCleared(city);
+export const cityHardUnlocked=city=>cityUnlocked(city);
 // S1700's name is authoritative on reconnect too. Only the exact server-owned
 // suffix in a PvE room represents the offline hard variant; mode stays native1.
 export const pveRoomDifficulty=room=>Number(room?.roomType)===4
